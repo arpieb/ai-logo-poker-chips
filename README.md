@@ -4,10 +4,17 @@
 single parametric OpenSCAD model. Drop any single-color SVG into `logos/` and
 you get a chip for it.
 
-| | | | | | | | |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| ![ChatGPT](previews/chip_chatgpt.png) | ![Claude](previews/chip_claude-ai-symbol.png) | ![DeepSeek](previews/chip_deepseek.png) | ![Gemini](previews/chip_google-gemini-sparkle.png) | ![Muse](previews/chip_muse.png) | ![Ollama](previews/chip_ollama-icon.png) | ![OpenRouter](previews/chip_openrouter.png) | ![Siri](previews/chip_siri.png) |
-| ChatGPT | Claude | DeepSeek | Gemini | Muse | Ollama | OpenRouter | Siri |
+| | |
+|:-:|:-:|
+| Apple Intelligence | ![Apple Intelligence](previews/chip_apple-intelligence.png) |
+| ChatGPT | ![ChatGPT](previews/chip_chatgpt.png) |
+| Claude | ![Claude](previews/chip_claude-ai-symbol.png) |
+| DeepSeek | ![DeepSeek](previews/chip_deepseek.png) |
+| Gemini | ![Gemini](previews/chip_google-gemini-sparkle.png) |
+| Muse | ![Muse](previews/chip_muse.png) |
+| Ollama | ![Ollama](previews/chip_ollama-icon.png) |
+| OpenRouter | ![OpenRouter](previews/chip_openrouter.png) |
+| Siri | ![Siri](previews/chip_siri.png) |
 
 Chips are standard casino size: 39 mm across and 3.3 mm thick. The logo and a
 decorative ring are inlaid flush on both faces, mirrored on the back so they
