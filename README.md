@@ -9,6 +9,7 @@ you get a chip for it.
 | Apple Intelligence | ![Apple Intelligence](previews/chip_apple-intelligence.png) |
 | ChatGPT | ![ChatGPT](previews/chip_chatgpt.png) |
 | Claude | ![Claude](previews/chip_claude-ai-symbol.png) |
+| Copilot | ![Copilot](previews/chip_copilot.png) |
 | DeepSeek | ![DeepSeek](previews/chip_deepseek.png) |
 | Gemini | ![Gemini](previews/chip_google-gemini-sparkle.png) |
 | Muse | ![Muse](previews/chip_muse.png) |
